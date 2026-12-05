@@ -80,8 +80,9 @@ Parameters:
   GeneratorLambdaFunctionRuntime:
     Type: String
     Description: "Runtime language for AWS Lambda function (static site generator)"
-    Default: "python3.9"
+    Default: "python3.15"
     AllowedValues:
+      - "python3.15"
       - "python3.9"
       - "python2.7"
       - "nodejs"
@@ -453,7 +454,7 @@ Resources:
       Role: !GetAtt LambdaExecutionRole.Arn
       MemorySize: 1536
       Timeout: 300
-      Runtime: python3.9
+      Runtime: python3.15
       Handler: index.handler
       Code:
         S3Bucket: !Ref SyncLambdaFunctionS3Bucket
