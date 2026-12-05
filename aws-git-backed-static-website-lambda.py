@@ -1,4 +1,4 @@
-#!/usr/bin/python3.9
+#!/usr/bin/python3.15
 #
 # Lambda function for git-backed-static-website
 #
